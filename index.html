@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>✨ AI Prompt Generator</h1>
+            <p>Create effective AI prompts easily!</p>
+        </header>
+
+        <div class="main-content">
+
+            <!-- Input Section -->
+            <section class="input-section">
+
+                <h2>Build Your Prompt</h2>
+
+                <label for="role">1. Role</label>
+                <input type="text" id="role"
+                placeholder="Example: Act as a teacher">
+
+                <label for="task">2. Task</label>
+                <textarea id="task"
+                placeholder="What should AI do?"></textarea>
+
+                <label for="context">3. Context</label>
+                <textarea id="context"
+                placeholder="Provide background information"></textarea>
+
+                <label for="constraints">4. Constraints</label>
+                <textarea id="constraints"
+                placeholder="Mention rules and limitations"></textarea>
+
+                <label for="format">5. Output Format</label>
+
+                <select id="format">
+                    <option value="Structured explanation">
+                        Structured Explanation
+                    </option>
+                    <option value="Bullet points">
+                        Bullet Points
+                    </option>
+                    <option value="Step-by-step guide">
+                        Step-by-step Guide
+                    </option>
+                    <option value="Table">
+                        Table
+                    </option>
+                    <option value="Essay">
+                        Essay
+                    </option>
+                    <option value="Presentation">
+                        Presentation
+                    </option>
+                </select>
+
+                <button id="generateBtn">
+                    ✨ Generate Prompt
+                </button>
+
+                <button id="sampleBtn" class="sample-btn">
+                    📌 Load Sample Prompt
+                </button>
+
+                <button id="clearBtn" class="clear-btn">
+                    🗑 Clear All
+                </button>
+
+            </section>
+
+            <!-- Output Section -->
+            <section class="output-section">
+
+                <h2>Generated Prompt</h2>
+
+                <div class="output-box">
+
+                    <p id="output">
+                        Your generated prompt will appear here...
+                    </p>
+
+                </div>
+
+                <button id="copyBtn">
+                    📋 Copy Prompt
+                </button>
+
+            </section>
+
+        </div>
+
+        <footer>
+            <p>Designed for College Students | AI Prompt Generator</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
